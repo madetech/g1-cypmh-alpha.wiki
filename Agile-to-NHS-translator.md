@@ -20,8 +20,9 @@ This page explains words typically used in agile teams and those also used withi
 <br>
 
 # Useful terms and concepts
+
 | Agile term |  Explanation in plain english |
-|--|---|--|
+|--|---|
 |<a name=prime-directive>Prime directive</a>|  The understanding in a team that: **"Regardless of what we discover, we understand and truly believe that everyone did the best job they could, given what they knew at the time, their skills and abilities, the resources available, and the situation at hand."** - going into a [Retro](#retro) with this in mind allows us to make it a positive experience about *learning and growing* as a team rather than assigning blame or complaining. | 
 |<a name="backlog">Backlog</a>|  A prioritized queue of features the NHS wants. It is used in sprint planning to decide what the goal of each sprint should be. If using [Kanban](#kanban), tasks will be picked up from the front of the backlog. The backlog is flexible and can change throughout the project (see [backlog refinement](#backlog-refinement)).| 
 |<a name="vertical-slices">Vertical Slices</a>|  Small, well defined features that can be delivered through the entire tech stack in a fairly short time period - eg. a button on a web page which, when clicked, adds information to a database. </br><small>These are in contrast to working on a website separately to its back end logic and database. One of the benefits of vertical slices is the progress is generally visible to everyone, not just developers - great for the Sprint [Showcase](#showcase)!</small>
